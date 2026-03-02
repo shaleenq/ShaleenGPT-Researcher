@@ -1,0 +1,17 @@
+[project]
+name = "shaleen-gpt-researcher"
+version = "0.1.0"
+description = "High-quality, resumable 20k-word research reports using GPT Researcher"
+requires-python = ">=3.10"
+dependencies = [
+  "gpt-researcher",
+  "python-dotenv",
+  "pyyaml",
+  "rich",
+  "pydantic",
+  "tqdm",
+  "python-docx"
+]
+
+[project.scripts]
+superreport = "superreport.cli:main"

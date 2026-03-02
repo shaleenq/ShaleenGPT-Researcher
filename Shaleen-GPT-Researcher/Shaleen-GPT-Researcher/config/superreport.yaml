@@ -1,0 +1,28 @@
+target_words: 20000
+language: English
+tone: formal
+
+outline:
+  min_sections: 10
+  max_sections: 14
+  min_subsections: 3
+  max_subsections: 6
+
+section_words:
+  min: 1200
+  max: 1900
+
+quality:
+  require_citations_per_section: true
+  min_citations_per_section: 4
+  prefer_recent_years: 5
+  block_low_quality_domains: true
+
+export:
+  markdown: true
+  docx: true
+
+run:
+  resumable: true
+  cache_sources: true
+  max_attempts_per_section: 3
